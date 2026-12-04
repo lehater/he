@@ -4,9 +4,9 @@
 
 HE — рабочая среда для измерения, диагностики и совершенствования harness рабочих проектов. Цель — улучшать качество результата и эффективность, сохраняя исходный замысел и измеряя состояние до и после изменений. RSS — первый пилот.
 
-- [GitHub Project №8](https://github.com/users/lehater/projects/8) — источник истины о задачах, приоритетах, статусах и зависимостях.
-- [lehater/ai-lab](https://github.com/lehater/ai-lab) — измерения и автоматизация.
-- [lehater/rss](https://github.com/lehater/rss) — пилот для применения и оценки.
+- [GitHub Project №8](https://github.com/users/lehater/projects/8) и Issues репозитория [lehater/he](https://github.com/lehater/he) — источник истины о backlog, приоритетах, статусах и зависимостях HE.
+- [lehater/ai-lab](https://github.com/lehater/ai-lab) — поставщик измерительной инфраструктуры и автоматизации.
+- [lehater/rss](https://github.com/lehater/rss) — первый рабочий проект для применения и оценки harness.
 - [lehater/harness](https://github.com/lehater/harness) — самостоятельный продукт управления инженерными знаниями; не смешивать его назначение с HE.
 - [lehater/napms-2](https://github.com/lehater/napms-2) — потенциальный дополнительный потребитель.
 

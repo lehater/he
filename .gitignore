@@ -1,0 +1,17 @@
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime and temporary artifacts
+*.log
+*.tmp
+__pycache__/

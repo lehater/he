@@ -8,6 +8,8 @@
 
 Локальные состояния относятся к проверенной машине и аккаунту. Они не доказывают, что идентичная конфигурация есть у других исполнителей. Агрегаты относятся ко всему доступному Langfuse-проекту и не привязаны к конкретной Issue, ветке или конфигурации harness.
 
+Проверяемая форма запросов: Observations API v2 — `list --all --max-items 500 --from-start-time 2026-12-04T00:00:00Z --fields core,basic,time,model,usage,metrics,trace_context`; Metrics API v2 — `view=observations`, `count/count`, группировка по `name,type` за 4 декабря UTC и отдельно месячная группировка с фильтром `isRootObservation=true`. Проверены `health get`, `projects list` и `list --all --max-items 1000` для datasets, scores, experiments, score configs и prompts (для experiments нижняя граница — 2020-01-01 UTC). Запросы выполнялись с существующими локальными credentials, значения которых не сохранялись в вывод.
+
 ## Реестр компонентов и потоков
 
 | Компонент / владелец | Точка входа и сбор | Хранение и анализ | Подтверждённое состояние и пределы |
